@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Protocolos Web</title>
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+background-color:#0a0a0a;
+color:#ffffff;
+line-height:1.6;
+}
+
+header{
+background-color:#0b1c2d;
+padding:20px;
+text-align:center;
+}
+
+header h1{
+color:#ffffff;
+font-size:1.8rem;
+}
+
+nav{
+margin-top:10px;
+}
+
+nav a{
+color:#9fd3ff;
+text-decoration:none;
+margin:0 10px;
+font-size:0.9rem;
+}
+
+main{
+padding:20px;
+}
+
+section{
+background-color:#111827;
+padding:20px;
+margin-bottom:20px;
+border-radius:8px;
+}
+
+section h2{
+color:#9fd3ff;
+margin-bottom:10px;
+font-size:1.4rem;
+}
+
+section p{
+font-size:0.95rem;
+}
+
+.protocolos{
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+.card{
+background-color:#0b1c2d;
+padding:15px;
+border-radius:6px;
+}
+
+.card h3{
+color:#ffffff;
+margin-bottom:5px;
+font-size:1.1rem;
+}
+
+.card p{
+font-size:0.9rem;
+}
+
+.datos{
+display:flex;
+flex-direction:column;
+gap:8px;
+}
+
+.contacto{
+display:flex;
+flex-direction:column;
+gap:10px;
+}
+
+.contacto input,
+.contacto textarea{
+padding:10px;
+border:none;
+border-radius:5px;
+font-size:0.9rem;
+}
+
+.contacto button{
+background-color:#1e90ff;
+color:#ffffff;
+border:none;
+padding:10px;
+border-radius:5px;
+font-size:1rem;
+}
+
+footer{
+background-color:#0b1c2d;
+text-align:center;
+padding:15px;
+font-size:0.8rem;
+color:#9fd3ff;
+}
+
+@media(min-width:768px){
+.protocolos{
+flex-direction:row;
+}
+.card{
+flex:1;
+}
+}
+
+@media(min-width:1024px){
+main{
+max-width:1000px;
+margin:auto;
+}
+header h1{
+font-size:2.2rem;
+}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Protocolos utilizados en la Web</h1>
+<nav>
+<a href="#inicio">Inicio</a>
+<a href="#protocolos">Protocolos</a>
+<a href="#datos">Datos personales</a>
+<a href="#contacto">Contacto</a>
+</nav>
+</header>
+
+<main>
+
+<section id="inicio">
+<h2>Inicio</h2>
+<p>
+Este sitio tiene como objetivo informar de manera sencilla sobre los principales protocolos utilizados en la web. 
+Los protocolos permiten que la información viaje correctamente entre servidores y dispositivos, haciendo posible la navegación en internet.
+La información presentada está basada en la infografía realizada previamente.
+</p>
+</section>
+
+<section id="protocolos">
+<h2>Protocolos Web</h2>
+<div class="protocolos">
+<div class="card">
+<h3>HTTP</h3>
+<p>
+Es el protocolo básico para la transferencia de información en la web. Permite que el navegador solicite páginas a un servidor.
+</p>
+</div>
+<div class="card">
+<h3>HTTPS</h3>
+<p>
+Funciona de manera similar a HTTP, pero añade seguridad mediante cifrado para proteger los datos del usuario.
+</p>
+</div>
+<div class="card">
+<h3>FTP</h3>
+<p>
+Se utiliza para la transferencia de archivos entre computadoras a través de una red.
+</p>
+</div>
+</div>
+</section>
+
+<section id="datos">
+<h2>Datos personales</h2>
+<div class="datos">
+<p><strong>Nombre:</strong> Farhod Emmanuel Aguirre Portal</p>
+<p><strong>Carrera:</strong> Diseño Multimedia</p>
+<p><strong>Materia:</strong> Programación Web</p>
+<p><strong>Proyecto:</strong> Sitio informativo personal</p>
+</div>
+</section>
+
+<section id="contacto">
+<h2>Contacto</h2>
+<div class="contacto">
+<input type="text" placeholder="Nombre">
+<input type="tel" placeholder="Teléfono">
+<textarea rows="4" placeholder="Mensaje"></textarea>
+<button>Enviar</button>
+</div>
+</section>
+
+</main>
+
+<footer>
+<p></p>
+</footer>
+
+</body>
+</html>
+
+
